@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471166795283",
+    "project_id": "dogmatch-7fa20",
+    "storage_bucket": "dogmatch-7fa20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471166795283:android:f0219bd6934bb70aa7c9e6",
+        "android_client_info": {
+          "package_name": "com.example.dogmatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9B6qARXX9OCahE8845LrfvlTsbujR2qU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
